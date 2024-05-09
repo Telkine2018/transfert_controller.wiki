@@ -2,9 +2,9 @@
 ## Features
 
 - add a new combinator 
-- at a train station, can add filters to wagon to have exact loading
-- read filter on wagon to output missing items
-- unstuck filtered inserters if a missing item is no longer needed
+- at a train station, read a signal and add filters to wagon to match the count of items
+- read filter on wagon, compute missing items and write to the output of the combinator
+- when a train leave the station, scan filtered inserters and remove stuck items
 
 ## Usage 1: create a train payload from a set of signal
 
